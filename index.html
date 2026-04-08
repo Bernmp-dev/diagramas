@@ -44,11 +44,14 @@
     }
 
     .card {
+      display: block;
       background: #161b22;
       border: 1px solid #30363d;
       border-radius: 8px;
       overflow: hidden;
       transition: border-color 0.2s, transform 0.2s;
+      text-decoration: none;
+      cursor: pointer;
     }
 
     .card:hover {
@@ -73,18 +76,6 @@
       font-weight: 500;
       color: #58a6ff;
     }
-
-    .card-body a {
-      display: inline-block;
-      margin-top: 0.5rem;
-      font-size: 0.8rem;
-      color: #8b949e;
-      text-decoration: none;
-    }
-
-    .card-body a:hover {
-      color: #58a6ff;
-    }
   </style>
 </head>
 <body>
@@ -94,13 +85,13 @@
   </header>
 
   <div class="gallery">
-    <div class="card">
+    <a class="card" href="Diagrama-Documentoscopia.png" target="_blank">
       <img src="Diagrama-Documentoscopia.png" alt="Diagrama Documentoscopia" />
       <div class="card-body">
         <h2>Documentoscopia</h2>
-        <a href="Diagrama-Documentoscopia.png" target="_blank">Ver imagem completa →</a>
+        <span style="display:inline-block;margin-top:0.5rem;font-size:0.8rem;color:#8b949e;">Ver imagem completa →</span>
       </div>
-    </div>
+    </a>
   </div>
 </body>
 </html>
